@@ -1,7 +1,4 @@
-"""Database package for Gimnasio Antiguo.
-
-This package exposes helper functions for database initialization and user management.
-"""
+"""Database package for Gimnasio Antiguo. """
 
 from .db import (
     init_db,
