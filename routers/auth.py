@@ -11,7 +11,7 @@ router = APIRouter(prefix="/auth", tags=["Autenticación"])
 
 # Rutas relativas al frontend
 BASE_DIR = Path(__file__).resolve().parent
-TEMPLATES_DIR = BASE_DIR.parents[3] / "frontend" / "templates"
+TEMPLATES_DIR = BASE_DIR.parents[2] / "frontend" / "templates"
 
 templates = Jinja2Templates(directory=str(TEMPLATES_DIR))
 
